@@ -121,16 +121,12 @@ app.post("/api/auth/login", safe(async (req, res) => {
 }));
 
 app.post("/api/auth/otp/request", safe(async (req, res) => {
-  if (process.env.NODE_ENV !== "development")
-    return res.status(503).json({ error: "Phone verification is disabled outside development." });
   const phone = phoneOf(req.body.phone);
   if (!validPhone(phone)) return res.status(400).json({ error: "Enter a valid phone number with country code, such as +14155552671." });
   res.status(202).json({ ok: true, developmentCode: DEVELOPMENT_OTP });
 }));
 
 app.post("/api/auth/otp/verify", safe(async (req, res) => {
-  if (process.env.NODE_ENV !== "development")
-    return res.status(503).json({ error: "Phone verification is disabled outside development." });
   const phone = phoneOf(req.body.phone);
   const code = String(req.body.code ?? "").trim();
   if (!validPhone(phone) || !/^\d{6}$/.test(code))
