@@ -353,8 +353,59 @@
 }
 
 .req b:first-child,
-.req span {
+.req > span {
   margin-right: auto;
+}
+
+.creator-booking-link {
+  color: #d4d4d8;
+  font-size: 12px;
+  text-decoration: underline;
+}
+
+.booking-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #0006;
+}
+
+.booking-modal {
+  position: relative;
+  width: min(100%, 420px);
+  padding: 28px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 50px #0003;
+}
+
+.booking-modal h2 {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.booking-modal p {
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+}
+
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
 }
 
 @media (max-width: 900px) {
