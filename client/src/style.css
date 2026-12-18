@@ -1,0 +1,38 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,sans-serif;color:#18181b;background:#fdfdfd;min-height:100vh;display:grid;place-items:center;padding:16px}
+.backdrop{position:fixed;inset:0;text-align:center;filter:blur(3px);opacity:.18;padding-top:150px}
+.backdrop h1{font-size:46px;line-height:1.2}.backdrop div{width:70%;height:460px;margin:100px auto;background:#bbb}
+.card{position:relative;width:100%;max-width:560px;background:#fff;border:1px solid #ececee;border-radius:16px;padding:48px;box-shadow:0 12px 40px #0000001a}
+.card.narrow{max-width:440px;padding:40px}
+form{display:flex;flex-direction:column;gap:16px}
+h2{text-align:center;font-size:21px;font-weight:600}h2.big{font-size:28px;font-weight:700}h3{font-size:17px}
+.sub{text-align:center;color:#71717a;font-size:15px;margin-top:-6px}.hint{color:#71717a;font-size:14px;margin-top:-6px}
+.logo{width:72px;height:72px;border-radius:50%;background:#f1f1f3;align-self:center}
+.avatar{width:90px;height:90px;background:#d9d9dc;display:grid;place-items:center;font-size:32px;filter:grayscale(1)}
+.row{display:flex;justify-content:space-between;font-size:15px}.row.two{gap:12px}.row.two label{flex:1;min-width:0}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:500}
+input{width:100%;height:54px;padding:0 16px;border:1px solid #e4e4e7;border-radius:10px;font:15px Inter,sans-serif}
+input.bad{border-color:#dc2626}.error{color:#dc2626;font-size:13px}
+button{font:600 15px Inter,sans-serif;cursor:pointer}
+.primary,.social{height:48px;border-radius:10px;border:0}
+.primary{background:#18181b;color:#fff}.primary:disabled{background:#e4e4e7;color:#a1a1aa;cursor:default}
+.social{background:#fafafa;border:1px solid #ececee;margin-top:-4px}
+hr{border:0;border-top:1px solid #ececee;margin:8px -48px}
+.link{background:none;border:0;color:inherit;font-weight:500}.back{align-self:flex-start;font-size:20px}
+.chip{display:flex;justify-content:space-between;background:#f4f4f5;border-radius:10px;padding:16px;font-size:15px}
+.pw{position:relative}.pw input{padding-right:70px}.pw button{position:absolute;right:12px;top:18px;font-size:13px}
+@media(max-width:600px){.card,.card.narrow{padding:24px}hr{margin:8px -24px}.backdrop h1{font-size:28px}}
+.right{align-self:flex-end;font-size:14px}
+.otp{position:relative;flex-direction:row;justify-content:space-between}
+.otp input{position:absolute;inset:0;opacity:0}
+.otp span{width:54px;height:54px;border:1px solid #e4e4e7;border-radius:10px;display:grid;place-items:center;font-size:18px}
+.otp:focus-within span{border-color:#a1a1aa}.otp.bad span{border-color:#dc2626;color:#dc2626}
+.landing{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;background:#fafafa;padding:0 16px 48px;min-height:100vh;height:max-content}
+.landing header{align-self:stretch;display:flex;justify-content:space-between;align-items:center;height:68px;margin:0 -16px 92px;padding:0 24px;border-bottom:1px solid #eee}
+.landing header i{width:110px;height:24px;background:#ccc}.landing nav{display:flex;gap:32px;color:#71717a;font-size:14px}
+.landing header div{display:flex;gap:20px}.landing button{height:42px;padding:0 24px;border-radius:8px}.landing header .link{padding:0}
+.landing small{color:#a1a1aa;letter-spacing:1px;margin-bottom:16px}.landing h1{font-size:48px;line-height:1.2}
+.landing p{max-width:560px;color:#71717a;margin:22px 0}.landing section{display:flex;gap:12px}
+.landing .outline{background:#fff;border:1px solid #d4d4d8}
+.landing figure{width:100%;max-width:1000px;height:460px;margin-top:22px;background:#d9d9d9;display:grid;place-items:center;color:#71717a}
+@media(max-width:700px){.landing nav{display:none}.landing h1{font-size:30px}.otp span{width:40px}}
